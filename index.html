@@ -4,14 +4,27 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DevBook - Online Gaming Platform</title>
+
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '916104831179181');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=916104831179181&ev=PageView&noscript=1"
+    /></noscript>
     <style>
         body { margin: 0; padding: 0; font-family: sans-serif; background-color: #0b0f19; color: white; text-align: center; }
         .container { padding: 40px 20px; }
         .logo { color: #ffcc00; font-size: 35px; font-weight: bold; margin-bottom: 10px; }
-        h1 { font-size: 28px; margin-bottom: 15px; color: #ffffff; }
-        .sub-text { color: #a0aec0; margin-bottom: 30px; }
-        .btn { display: inline-block; background-color: #25d366; color: white; padding: 15px 40px; text-decoration: none; font-size: 20px; border-radius: 8px; font-weight: bold; }
-        .disclaimer { margin-top: 50px; font-size: 12px; color: #718096; padding: 20px; line-height: 1.6; border-top: 1px solid #2d3748; }
+        .btn { display: inline-block; background-color: #25d366; color: white; padding: 15px 40px; text-decoration: none; font-size: 20px; border-radius: 8px; font-weight: bold; margin-top: 20px;}
     </style>
 </head>
 <body>
@@ -19,16 +32,11 @@
 <div class="container">
     <div class="logo">DEVBOOK</div>
     <h1>Premium Online Sports Analysis & Gaming</h1>
-    <p class="sub-text">Join India's most trusted platform for sports enthusiasts.</p>
+    <p>Join India's most trusted platform for sports enthusiasts.</p>
     
-    <a href="https://wa.me/919279906289?text=Hello+DevBook+I+want+to+know+more" class="btn">
+    <a href="https://wa.me/919279906289?text=Hello+DevBook+I+want+to+know+more" class="btn" onclick="fbq('track', 'Contact');">
         Get Started on WhatsApp
     </a>
-
-    <div class="disclaimer">
-        <p><b>Terms & Conditions:</b> This platform is for entertainment purposes only. Users must be 18+ years of age. We support responsible gaming. This service is not available in states where prohibited by law.</p>
-        <p>© 2026 DevBook. All Rights Reserved.</p>
-    </div>
 </div>
 
 </body>
